@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Export_Output_93d3a5f2_ca0b_4d55_8f1d_ca6eec80b331","permalink":"001","dataHash":"sha256:496164fd856ca35f2475bb70dd71cc52e06768e37e7f9a8b35169ead43e53c75","pbfHash":null,"pbfOptions":null,"outputKey":"Export_Output_1"}]};
